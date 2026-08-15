@@ -119,6 +119,21 @@ body::after {
   box-shadow: 0 4px 18px var(--accent-glow);
 }
 
+.logo-img {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--border);
+  box-shadow: 0 4px 14px var(--accent-glow);
+}
+
+.footer-logo-img {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
+
 .logo-text {
   font-weight: 700;
   font-size: 18px;
@@ -536,13 +551,6 @@ body::after {
   align-items: center;
   gap: 10px;
   font-size: 15px;
-}
-
-.logo-icon-sm {
-  width: 28px;
-  height: 28px;
-  font-size: 14px;
-  border-radius: 7px;
 }
 
 .footer-copy {
